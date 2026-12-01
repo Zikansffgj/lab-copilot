@@ -1,1 +1,5 @@
-def foo():\n    return 1\n
+def foo():
+    return 1
+
+def bar():
+    return 2
